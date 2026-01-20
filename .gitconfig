@@ -1,5 +1,5 @@
 # This is Git's per-user configuration file.
 [user]
 # Please adapt and uncomment the following lines:
-#	name = Ubuntu
-#	email = ubuntu@ip-192-168-10-12.eu-central-1.compute.internal
+	name = Ethan
+	email = ethan.costenaro@gmail.com
