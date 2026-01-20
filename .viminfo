@@ -12,7 +12,9 @@
 ~h
 # Command Line History (newest to oldest):
 :wq
-|2,0,1768916672,,"wq"
+|2,0,1768917079,,"wq"
+:q!
+|2,0,1768917032,,"q!"
 :wq!
 |2,0,1768916551,,"wq!"
 :q
@@ -29,36 +31,142 @@
 # Registers:
 
 # File marks:
-'0  1  8  ~/.gitconfig
-|4,48,1,8,1768916672,"~/.gitconfig"
-'1  3  48  ~/.gitconfig
-|4,49,3,48,1768916551,"~/.gitconfig"
-'2  3  48  ~/.gitconfig
-|4,50,3,48,1768916551,"~/.gitconfig"
-'3  4  0  ~/.gitconfig
-|4,51,4,0,1768916524,"~/.gitconfig"
-'4  4  0  ~/.gitconfig
-|4,52,4,0,1768916524,"~/.gitconfig"
-'5  1  47  ~/README.md
-|4,53,1,47,1768916368,"~/README.md"
-'6  1  0  ~/README.md
-|4,54,1,0,1768916158,"~/README.md"
-'7  5  54  ~/README.md
-|4,55,5,54,1768916073,"~/README.md"
-'8  5  54  ~/README.md
-|4,56,5,54,1768916073,"~/README.md"
+'0  1  0  ~/.gitignore
+|4,48,1,0,1768917079,"~/.gitignore"
+'1  1  0  ~/.gitignore
+|4,49,1,0,1768917069,"~/.gitignore"
+'2  1  0  ~/.gitignore
+|4,50,1,0,1768917032,"~/.gitignore"
+'3  1  0  ~/.gitignore
+|4,51,1,0,1768917032,"~/.gitignore"
+'4  1  8  ~/.gitconfig
+|4,52,1,8,1768916672,"~/.gitconfig"
+'5  3  48  ~/.gitconfig
+|4,53,3,48,1768916551,"~/.gitconfig"
+'6  3  48  ~/.gitconfig
+|4,54,3,48,1768916551,"~/.gitconfig"
+'7  4  0  ~/.gitconfig
+|4,55,4,0,1768916524,"~/.gitconfig"
+'8  4  0  ~/.gitconfig
+|4,56,4,0,1768916524,"~/.gitconfig"
+'9  1  47  ~/README.md
+|4,57,1,47,1768916368,"~/README.md"
 
 # Jumplist (newest first):
+-'  1  0  ~/.gitignore
+|4,39,1,0,1768917079,"~/.gitignore"
+-'  1  0  ~/.gitignore
+|4,39,1,0,1768917069,"~/.gitignore"
+-'  1  0  ~/.gitignore
+|4,39,1,0,1768917032,"~/.gitignore"
+-'  1  8  ~/.gitconfig
+|4,39,1,8,1768916672,"~/.gitconfig"
+-'  1  8  ~/.gitconfig
+|4,39,1,8,1768916672,"~/.gitconfig"
+-'  1  8  ~/.gitconfig
+|4,39,1,8,1768916672,"~/.gitconfig"
+-'  1  8  ~/.gitconfig
+|4,39,1,8,1768916672,"~/.gitconfig"
+-'  1  8  ~/.gitconfig
+|4,39,1,8,1768916672,"~/.gitconfig"
+-'  1  8  ~/.gitconfig
+|4,39,1,8,1768916672,"~/.gitconfig"
+-'  1  8  ~/.gitconfig
+|4,39,1,8,1768916672,"~/.gitconfig"
 -'  1  8  ~/.gitconfig
 |4,39,1,8,1768916672,"~/.gitconfig"
 -'  3  48  ~/.gitconfig
 |4,39,3,48,1768916659,"~/.gitconfig"
+-'  3  48  ~/.gitconfig
+|4,39,3,48,1768916659,"~/.gitconfig"
+-'  3  48  ~/.gitconfig
+|4,39,3,48,1768916659,"~/.gitconfig"
+-'  3  48  ~/.gitconfig
+|4,39,3,48,1768916659,"~/.gitconfig"
+-'  3  48  ~/.gitconfig
+|4,39,3,48,1768916659,"~/.gitconfig"
+-'  3  48  ~/.gitconfig
+|4,39,3,48,1768916659,"~/.gitconfig"
+-'  3  48  ~/.gitconfig
+|4,39,3,48,1768916659,"~/.gitconfig"
+-'  3  48  ~/.gitconfig
+|4,39,3,48,1768916659,"~/.gitconfig"
+-'  3  48  ~/.gitconfig
+|4,39,3,48,1768916551,"~/.gitconfig"
+-'  3  48  ~/.gitconfig
+|4,39,3,48,1768916551,"~/.gitconfig"
+-'  3  48  ~/.gitconfig
+|4,39,3,48,1768916551,"~/.gitconfig"
+-'  3  48  ~/.gitconfig
+|4,39,3,48,1768916551,"~/.gitconfig"
+-'  3  48  ~/.gitconfig
+|4,39,3,48,1768916551,"~/.gitconfig"
+-'  3  48  ~/.gitconfig
+|4,39,3,48,1768916551,"~/.gitconfig"
+-'  3  48  ~/.gitconfig
+|4,39,3,48,1768916551,"~/.gitconfig"
 -'  3  48  ~/.gitconfig
 |4,39,3,48,1768916551,"~/.gitconfig"
 -'  4  0  ~/.gitconfig
 |4,39,4,0,1768916524,"~/.gitconfig"
 -'  4  0  ~/.gitconfig
 |4,39,4,0,1768916524,"~/.gitconfig"
+-'  4  0  ~/.gitconfig
+|4,39,4,0,1768916524,"~/.gitconfig"
+-'  4  0  ~/.gitconfig
+|4,39,4,0,1768916524,"~/.gitconfig"
+-'  4  0  ~/.gitconfig
+|4,39,4,0,1768916524,"~/.gitconfig"
+-'  4  0  ~/.gitconfig
+|4,39,4,0,1768916524,"~/.gitconfig"
+-'  4  0  ~/.gitconfig
+|4,39,4,0,1768916524,"~/.gitconfig"
+-'  4  0  ~/.gitconfig
+|4,39,4,0,1768916524,"~/.gitconfig"
+-'  4  0  ~/.gitconfig
+|4,39,4,0,1768916524,"~/.gitconfig"
+-'  4  0  ~/.gitconfig
+|4,39,4,0,1768916524,"~/.gitconfig"
+-'  4  0  ~/.gitconfig
+|4,39,4,0,1768916524,"~/.gitconfig"
+-'  4  0  ~/.gitconfig
+|4,39,4,0,1768916524,"~/.gitconfig"
+-'  4  0  ~/.gitconfig
+|4,39,4,0,1768916524,"~/.gitconfig"
+-'  4  0  ~/.gitconfig
+|4,39,4,0,1768916524,"~/.gitconfig"
+-'  4  0  ~/.gitconfig
+|4,39,4,0,1768916524,"~/.gitconfig"
+-'  4  0  ~/.gitconfig
+|4,39,4,0,1768916524,"~/.gitconfig"
+-'  1  0  ~/.gitconfig
+|4,39,1,0,1768916454,"~/.gitconfig"
+-'  1  0  ~/.gitconfig
+|4,39,1,0,1768916454,"~/.gitconfig"
+-'  1  0  ~/.gitconfig
+|4,39,1,0,1768916454,"~/.gitconfig"
+-'  1  0  ~/.gitconfig
+|4,39,1,0,1768916454,"~/.gitconfig"
+-'  1  0  ~/.gitconfig
+|4,39,1,0,1768916454,"~/.gitconfig"
+-'  1  0  ~/.gitconfig
+|4,39,1,0,1768916454,"~/.gitconfig"
+-'  1  0  ~/.gitconfig
+|4,39,1,0,1768916454,"~/.gitconfig"
+-'  1  0  ~/.gitconfig
+|4,39,1,0,1768916454,"~/.gitconfig"
+-'  1  0  ~/.gitconfig
+|4,39,1,0,1768916454,"~/.gitconfig"
+-'  1  0  ~/.gitconfig
+|4,39,1,0,1768916454,"~/.gitconfig"
+-'  1  0  ~/.gitconfig
+|4,39,1,0,1768916454,"~/.gitconfig"
+-'  1  0  ~/.gitconfig
+|4,39,1,0,1768916454,"~/.gitconfig"
+-'  1  0  ~/.gitconfig
+|4,39,1,0,1768916454,"~/.gitconfig"
+-'  1  0  ~/.gitconfig
+|4,39,1,0,1768916454,"~/.gitconfig"
 -'  1  0  ~/.gitconfig
 |4,39,1,0,1768916454,"~/.gitconfig"
 -'  1  0  ~/.gitconfig
@@ -79,72 +187,81 @@
 |4,39,1,47,1768916368,"~/README.md"
 -'  1  47  ~/README.md
 |4,39,1,47,1768916368,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1768916158,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1768916158,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1768916158,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1768916158,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1768916158,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1768916158,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1768916158,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1768916158,"~/README.md"
--'  5  54  ~/README.md
-|4,39,5,54,1768916073,"~/README.md"
--'  5  54  ~/README.md
-|4,39,5,54,1768916073,"~/README.md"
--'  5  54  ~/README.md
-|4,39,5,54,1768916073,"~/README.md"
--'  5  54  ~/README.md
-|4,39,5,54,1768916073,"~/README.md"
--'  5  54  ~/README.md
-|4,39,5,54,1768916073,"~/README.md"
--'  5  54  ~/README.md
-|4,39,5,54,1768916073,"~/README.md"
--'  5  54  ~/README.md
-|4,39,5,54,1768916073,"~/README.md"
--'  5  54  ~/README.md
-|4,39,5,54,1768916073,"~/README.md"
--'  5  54  ~/README.md
-|4,39,5,54,1768916073,"~/README.md"
--'  5  54  ~/README.md
-|4,39,5,54,1768916073,"~/README.md"
--'  5  54  ~/README.md
-|4,39,5,54,1768916073,"~/README.md"
--'  5  54  ~/README.md
-|4,39,5,54,1768916073,"~/README.md"
--'  5  54  ~/README.md
-|4,39,5,54,1768916073,"~/README.md"
--'  5  54  ~/README.md
-|4,39,5,54,1768916073,"~/README.md"
--'  5  54  ~/README.md
-|4,39,5,54,1768916073,"~/README.md"
--'  5  54  ~/README.md
-|4,39,5,54,1768916073,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1768916033,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1768916033,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1768916033,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1768916033,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1768916033,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1768916033,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1768916033,"~/README.md"
--'  1  0  ~/README.md
-|4,39,1,0,1768916033,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
+-'  1  47  ~/README.md
+|4,39,1,47,1768916368,"~/README.md"
 
 # History of marks within files (newest to oldest):
+
+> ~/.gitignore
+	*	1768917077	0
+	"	1	0
+	^	1	1
+	.	1	0
+	+	1	0
 
 > ~/.gitconfig
 	*	1768916668	0
